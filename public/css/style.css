@@ -1,0 +1,64 @@
+/* Styles for the front page */
+.front-page {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: #6a5acd; /* Purple shade background */
+    color: #fff; /* White text color */
+    font-family: Arial, sans-serif;
+  }
+  
+  .front-page h2 {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+  }
+  
+  .games-container {
+    display: flex;
+    gap: 2rem;
+    margin-top: 2rem;
+  }
+  
+  .game-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow: 0 0 20px rgba(122, 108, 183, 0.5); /* Glow effect */
+    transition: transform 0.3s ease; /* Smooth transition on hover */
+  }
+  
+  .game-container:hover {
+    transform: scale(1.05); /* Scale up on hover */
+  }
+  
+  .game-title {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+  }
+  
+  .game-image {
+    width: 200px;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3); /* Image shadow */
+  }
+  
+  .game-link {
+    margin-top: 1rem;
+    text-decoration: none;
+    color: #fff;
+    background-color: #483d8b; /* Dark purple button */
+    padding: 0.5rem 1rem;
+    border-radius: 0.5rem;
+    transition: background-color 0.3s ease; /* Smooth transition on hover */
+  }
+  
+  .game-link:hover {
+    background-color: #6959cd; /* Lighter purple on hover */
+  }
+  
